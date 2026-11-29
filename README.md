@@ -1,8 +1,8 @@
 # Course-Reservation-and-Exam-registration-systems
 
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225230249
+# Name: SANTHOSHKUMAR J
+# Date: 28.11.2026
 
 
 # AIM:
@@ -40,6 +40,7 @@ Specifying the context and requirements of a system
 → Modeling the basic flow of events in a sina use case.
 
 
+<img width="1118" height="876" alt="course and exam" src="https://github.com/user-attachments/assets/8e75fc61-15b5-4667-bd4e-dd3401d654c7" />
 
 
 
@@ -59,6 +60,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="921" height="700" alt="image" src="https://github.com/user-attachments/assets/59f2792f-5352-4c84-9507-36a462e5670e" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -67,6 +69,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+<img width="922" height="741" alt="image" src="https://github.com/user-attachments/assets/6d958920-abe2-48d9-a54c-76df3d1992ea" />
 
 
 
@@ -83,6 +86,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="1122" height="887" alt="course and exam registration package diagram" src="https://github.com/user-attachments/assets/24200411-12d5-48c2-98f7-b3b217606657" />
 
 
 # ACTIVITY DIAGRAM:
@@ -99,6 +103,7 @@ Describe the steps performed in a UML use case.
 
 
 
+<img width="1112" height="890" alt="course and exam activity diagram" src="https://github.com/user-attachments/assets/fda5fa76-5c59-407b-9741-872202565323" />
 
 
 # SEQUENCE DIAGRAM
@@ -119,6 +124,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 Plan and understand the detailed functionality of an existing or future scenario.
 
 
+<img width="912" height="715" alt="image" src="https://github.com/user-attachments/assets/191c30b5-5292-4e32-a44c-d3d149afbfc1" />
 
 
 
